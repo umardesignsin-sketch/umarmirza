@@ -1,0 +1,7 @@
+# Umar Mirza
+
+> Umar Mirza is a builder, designer and creator based in India who offers web design, development and growth services to businesses and individuals. He also builds his own products, including framertonextjs.com and rankvyze.com.
+
+## Pages
+
+- [own products](https://umarmirza.vercel.app/waitlist)
