@@ -9,5 +9,23 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-  return <HomePage />;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        data-rankvyze="service_schema"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Service",
+            name: "Web design, development, and growth",
+            description:
+              "Umar Mirza helps businesses and individuals bring their ideas to life on the internet through web design, development, and growth.",
+            url: "https://umarmirza.vercel.app/",
+          }),
+        }}
+      />
+      <HomePage />
+    </>
+  );
 }
