@@ -25,6 +25,20 @@ export default function Home() {
           }),
         }}
       />
+      <script
+        type="application/ld+json"
+        data-rankvyze="organization_schema"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            name: "Umar Mirza",
+            url: "https://umarmirza.vercel.app/",
+            description:
+              "Umar Mirza is a builder, designer and creator based in India who offers web design, development and growth services to businesses and individuals. He also builds his own products, including framertonextjs.com and rankvyze.com.",
+          }),
+        }}
+      />
       <HomePage />
     </>
   );
