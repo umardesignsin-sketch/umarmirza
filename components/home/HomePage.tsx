@@ -86,7 +86,14 @@ export function HomePage() {
           <p>I&apos;m Umar Mirza, a builder, designer, and creator.</p>
           <p>
             I help businesses and individuals bring their ideas to life on the
-            internet through web design, development, and growth.
+            internet through{" "}
+            <Link
+              href="/services"
+              className="underline decoration-transparent underline-offset-4 transition-colors duration-200 hover:decoration-[#111]"
+            >
+              web design, development, and growth
+            </Link>
+            .
           </p>
           <p>
             Over the years, I&apos;ve explored multiple paths — from doing a data
