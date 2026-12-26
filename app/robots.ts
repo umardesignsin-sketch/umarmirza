@@ -10,6 +10,18 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
         disallow: ["/admin", "/api"],
       },
+      {
+        userAgent: [
+          "GPTBot",
+          "OAI-SearchBot",
+          "ClaudeBot",
+          "Claude-SearchBot",
+          "PerplexityBot",
+          "Google-Extended",
+        ],
+        allow: "/",
+        disallow: ["/admin", "/api"],
+      },
     ],
     sitemap: `${site}/sitemap.xml`,
   };
