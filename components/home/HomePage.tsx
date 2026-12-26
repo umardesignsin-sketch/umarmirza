@@ -78,7 +78,7 @@ export function HomePage() {
       />
       <div className="mx-auto max-w-[560px] px-6 pb-16 pt-24 sm:pt-28">
         <h1 className="text-[15px] font-semibold tracking-[-0.01em] text-[#111]">
-          Umar Mirza
+          Umar Mirza, a web designer, developer and indie hacker in India
         </h1>
         <p className="mt-1 text-[13px] text-[#b0b0b0]">Updated Aug 22, 2026</p>
 
